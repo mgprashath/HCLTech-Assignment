@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\bin\Debug\net8.0\ELearningPlatform.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\bin\Debug\net8.0\ELearningPlatform.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\bin\Debug\net8.0\ELearningPlatform.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\bin\Debug\net8.0\ELearningPlatform.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\bin\Debug\net8.0\ELearningPlatform.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\refint\ELearningPlatform.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ELearningPlatform.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\ELearningPlatform\obj\Debug\net8.0\ref\ELearningPlatform.dll

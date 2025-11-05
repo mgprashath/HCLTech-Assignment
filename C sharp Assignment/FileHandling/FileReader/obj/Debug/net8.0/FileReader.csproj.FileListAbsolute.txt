@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\bin\Debug\net8.0\FileReader.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\bin\Debug\net8.0\FileReader.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\bin\Debug\net8.0\FileReader.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\bin\Debug\net8.0\FileReader.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\bin\Debug\net8.0\FileReader.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\refint\FileReader.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\FileReader.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileReader\obj\Debug\net8.0\ref\FileReader.dll

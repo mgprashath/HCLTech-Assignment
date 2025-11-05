@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\bin\Debug\net8.0\WordCounter.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\bin\Debug\net8.0\WordCounter.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\bin\Debug\net8.0\WordCounter.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\bin\Debug\net8.0\WordCounter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\bin\Debug\net8.0\WordCounter.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\refint\WordCounter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\WordCounter.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\WordCounter\obj\Debug\net8.0\ref\WordCounter.dll

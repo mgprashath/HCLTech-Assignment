@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A001DC7D-F979-4851-839A-E5B78BDA05D5}|ECommerceCart\\ECommerceCart.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\collections\\ecommercecart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A001DC7D-F979-4851-839A-E5B78BDA05D5}|ECommerceCart\\ECommerceCart.csproj|solutionrelative:ecommercecart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60E0EF8C-C84D-40C7-8FAC-0BB2B1EE4F65}|LibraryBookTrack\\LibraryBookTrack.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\collections\\librarybooktrack\\bookmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60E0EF8C-C84D-40C7-8FAC-0BB2B1EE4F65}|LibraryBookTrack\\LibraryBookTrack.csproj|solutionrelative:librarybooktrack\\bookmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5901D765-435A-49EA-9810-F54620069B88}|StudentDictionary\\StudentDictionary.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\collections\\studentdictionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5901D765-435A-49EA-9810-F54620069B88}|StudentDictionary\\StudentDictionary.csproj|solutionrelative:studentdictionary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4A9FA6D-22B4-4D3C-810D-E1EC8C7E4901}|QueueSimulation\\QueueSimulation.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\collections\\queuesimulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4A9FA6D-22B4-4D3C-810D-E1EC8C7E4901}|QueueSimulation\\QueueSimulation.csproj|solutionrelative:queuesimulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C745FED-77A9-4AF4-8836-7F887C262479}|ProductCatalog\\ProductCatalog.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\collections\\productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C745FED-77A9-4AF4-8836-7F887C262479}|ProductCatalog\\ProductCatalog.csproj|solutionrelative:productcatalog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\ECommerceCart\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceCart\\Program.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\ECommerceCart\\Program.cs",
+              "RelativeToolTip": "ECommerceCart\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:42:11.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookManager.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\LibraryBookTrack\\BookManager.cs",
+              "RelativeDocumentMoniker": "LibraryBookTrack\\BookManager.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\LibraryBookTrack\\BookManager.cs",
+              "RelativeToolTip": "LibraryBookTrack\\BookManager.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:42:01.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\StudentDictionary\\Program.cs",
+              "RelativeDocumentMoniker": "StudentDictionary\\Program.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\StudentDictionary\\Program.cs",
+              "RelativeToolTip": "StudentDictionary\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:41:50.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\QueueSimulation\\Program.cs",
+              "RelativeDocumentMoniker": "QueueSimulation\\Program.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\QueueSimulation\\Program.cs",
+              "RelativeToolTip": "QueueSimulation\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:41:42.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\ProductCatalog\\Program.cs",
+              "RelativeDocumentMoniker": "ProductCatalog\\Program.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\Collections\\ProductCatalog\\Program.cs",
+              "RelativeToolTip": "ProductCatalog\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:41:34.145Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

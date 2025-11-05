@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\bin\Debug\net8.0\StockPriceNotifier.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\bin\Debug\net8.0\StockPriceNotifier.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\bin\Debug\net8.0\StockPriceNotifier.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\bin\Debug\net8.0\StockPriceNotifier.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\bin\Debug\net8.0\StockPriceNotifier.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\refint\StockPriceNotifier.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\StockPriceNotifier.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\StockPriceNotifier\obj\Debug\net8.0\ref\StockPriceNotifier.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\bin\Debug\net8.0\FileParsingError.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\bin\Debug\net8.0\FileParsingError.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\bin\Debug\net8.0\FileParsingError.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\bin\Debug\net8.0\FileParsingError.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\bin\Debug\net8.0\FileParsingError.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\refint\FileParsingError.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\FileParsingError.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\FileParsingError\obj\Debug\net8.0\ref\FileParsingError.dll

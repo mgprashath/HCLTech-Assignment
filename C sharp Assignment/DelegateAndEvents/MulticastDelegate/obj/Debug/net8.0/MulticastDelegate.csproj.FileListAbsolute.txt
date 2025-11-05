@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\bin\Debug\net8.0\MulticastDelegate.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\bin\Debug\net8.0\MulticastDelegate.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\bin\Debug\net8.0\MulticastDelegate.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\bin\Debug\net8.0\MulticastDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\bin\Debug\net8.0\MulticastDelegate.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\refint\MulticastDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\MulticastDelegate.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\MulticastDelegate\obj\Debug\net8.0\ref\MulticastDelegate.dll

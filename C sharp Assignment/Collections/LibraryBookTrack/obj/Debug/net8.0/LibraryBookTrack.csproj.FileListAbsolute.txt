@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\bin\Debug\net8.0\LibraryBookTrack.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\bin\Debug\net8.0\LibraryBookTrack.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\bin\Debug\net8.0\LibraryBookTrack.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\bin\Debug\net8.0\LibraryBookTrack.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\bin\Debug\net8.0\LibraryBookTrack.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\refint\LibraryBookTrack.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\LibraryBookTrack.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\LibraryBookTrack\obj\Debug\net8.0\ref\LibraryBookTrack.dll

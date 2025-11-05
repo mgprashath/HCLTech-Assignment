@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\bin\Debug\net8.0\Encapsulation.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\bin\Debug\net8.0\Encapsulation.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\bin\Debug\net8.0\Encapsulation.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\bin\Debug\net8.0\Encapsulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\bin\Debug\net8.0\Encapsulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\refint\Encapsulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\Encapsulation.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\OOP\Encapsulation\obj\Debug\net8.0\ref\Encapsulation.dll

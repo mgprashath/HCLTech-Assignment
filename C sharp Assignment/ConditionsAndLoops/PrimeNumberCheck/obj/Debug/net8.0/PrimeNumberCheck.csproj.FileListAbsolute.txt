@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\bin\Debug\net8.0\PrimeNumberCheck.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\bin\Debug\net8.0\PrimeNumberCheck.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\bin\Debug\net8.0\PrimeNumberCheck.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\bin\Debug\net8.0\PrimeNumberCheck.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\bin\Debug\net8.0\PrimeNumberCheck.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\refint\PrimeNumberCheck.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\PrimeNumberCheck.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\PrimeNumberCheck\obj\Debug\net8.0\ref\PrimeNumberCheck.dll

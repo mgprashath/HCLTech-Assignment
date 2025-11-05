@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\bin\Debug\net8.0\RestaurantOrderingSystem.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\bin\Debug\net8.0\RestaurantOrderingSystem.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\bin\Debug\net8.0\RestaurantOrderingSystem.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\bin\Debug\net8.0\RestaurantOrderingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\bin\Debug\net8.0\RestaurantOrderingSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\refint\RestaurantOrderingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\RestaurantOrderingSystem.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\RestaurantOrderingSystem\obj\Debug\net8.0\ref\RestaurantOrderingSystem.dll

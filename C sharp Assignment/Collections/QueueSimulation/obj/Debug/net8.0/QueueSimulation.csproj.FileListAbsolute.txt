@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\bin\Debug\net8.0\QueueSimulation.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\bin\Debug\net8.0\QueueSimulation.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\bin\Debug\net8.0\QueueSimulation.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\bin\Debug\net8.0\QueueSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\bin\Debug\net8.0\QueueSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\refint\QueueSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\QueueSimulation.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\QueueSimulation\obj\Debug\net8.0\ref\QueueSimulation.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\bin\Debug\net8.0\OnlineOrderSystem.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\bin\Debug\net8.0\OnlineOrderSystem.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\bin\Debug\net8.0\OnlineOrderSystem.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\bin\Debug\net8.0\OnlineOrderSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\bin\Debug\net8.0\OnlineOrderSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\refint\OnlineOrderSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\OnlineOrderSystem.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\OnlineOrderSystem\obj\Debug\net8.0\ref\OnlineOrderSystem.dll

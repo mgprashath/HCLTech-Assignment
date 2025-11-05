@@ -1,0 +1,34 @@
+﻿[2025-11-04 22:06:46] [INFO] Application Started
+[2025-11-04 22:06:46] [WARNINIG] Low Disk Space
+[2025-11-04 22:06:46] [ERROR] Database connection failed
+[2025-11-04 22:06:46] [INFO] System ok
+[2025-11-04 22:07:07] [INFO] Application Started
+[2025-11-04 22:07:07] [WARNINIG] Low Disk Space
+[2025-11-04 22:07:07] [ERROR] Database connection failed
+[2025-11-04 22:09:04] [INFO] Application Started
+[2025-11-04 22:09:04] [WARNINIG] Low Disk Space
+[2025-11-04 22:09:04] [ERROR] Database connection failed
+[2025-11-04 22:09:04] [ERROR] Unhandled Exception: System.InvalidOperationException: System Fault
+   at LogGenerator.Program.Main(String[] args) in C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\Program.cs:line 19
+[2025-11-04 22:09:04] [INFO] Application Terminated
+[2025-11-04 22:09:09] [INFO] Application Started
+[2025-11-04 22:09:09] [WARNINIG] Low Disk Space
+[2025-11-04 22:09:09] [ERROR] Database connection failed
+[2025-11-04 22:09:09] [INFO] System ok
+[2025-11-04 22:09:09] [INFO] Application Terminated
+[2025-11-04 22:09:12] [INFO] Application Started
+[2025-11-04 22:09:12] [WARNINIG] Low Disk Space
+[2025-11-04 22:09:12] [ERROR] Database connection failed
+[2025-11-04 22:09:12] [INFO] System ok
+[2025-11-04 22:09:12] [INFO] Application Terminated
+[2025-11-04 22:09:33] [INFO] Application Started
+[2025-11-04 22:09:33] [WARNINIG] Low Disk Space
+[2025-11-04 22:09:33] [ERROR] Database connection failed
+[2025-11-04 22:09:33] [INFO] System ok
+[2025-11-04 22:09:33] [INFO] Application Terminated
+[2025-11-04 22:09:37] [INFO] Application Started
+[2025-11-04 22:09:37] [WARNINIG] Low Disk Space
+[2025-11-04 22:09:37] [ERROR] Database connection failed
+[2025-11-04 22:09:37] [ERROR] Unhandled Exception: System.InvalidOperationException: System Fault
+   at LogGenerator.Program.Main(String[] args) in C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\Program.cs:line 19
+[2025-11-04 22:09:37] [INFO] Application Terminated

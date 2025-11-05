@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\bin\Debug\net8.0\BasicDelegate.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\bin\Debug\net8.0\BasicDelegate.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\bin\Debug\net8.0\BasicDelegate.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\bin\Debug\net8.0\BasicDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\bin\Debug\net8.0\BasicDelegate.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\refint\BasicDelegate.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\BasicDelegate.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\DelegateAndEvents\BasicDelegate\obj\Debug\net8.0\ref\BasicDelegate.dll

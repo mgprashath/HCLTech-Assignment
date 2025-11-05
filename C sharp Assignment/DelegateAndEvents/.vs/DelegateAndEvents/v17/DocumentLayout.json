@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\DelegateAndEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CCEB037-7E22-4CE3-9B45-808C4569076E}|NotificationSystem\\NotificationSystem.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\delegateandevents\\notificationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CCEB037-7E22-4CE3-9B45-808C4569076E}|NotificationSystem\\NotificationSystem.csproj|solutionrelative:notificationsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E490F4CA-2644-44D9-A167-1524B78CF0F9}|OnlineOrderSystem\\OnlineOrderSystem.csproj|c:\\users\\prashath\\onedrive\\desktop\\dotnettraining\\c sharp assignment\\delegateandevents\\onlineordersystem\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E490F4CA-2644-44D9-A167-1524B78CF0F9}|OnlineOrderSystem\\OnlineOrderSystem.csproj|solutionrelative:onlineordersystem\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\DelegateAndEvents\\NotificationSystem\\Program.cs",
+              "RelativeDocumentMoniker": "NotificationSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\DelegateAndEvents\\NotificationSystem\\Program.cs",
+              "RelativeToolTip": "NotificationSystem\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA2wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:18:11.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\DelegateAndEvents\\OnlineOrderSystem\\EmailService.cs",
+              "RelativeDocumentMoniker": "OnlineOrderSystem\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Prashath\\OneDrive\\Desktop\\DotNetTraining\\C sharp Assignment\\DelegateAndEvents\\OnlineOrderSystem\\EmailService.cs",
+              "RelativeToolTip": "OnlineOrderSystem\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:12:31.315Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

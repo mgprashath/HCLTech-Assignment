@@ -1,0 +1,4 @@
+﻿Write a program that counts the number of words and lines in a given file and displays the result.
+
+Read data from an existing text file and display it line by line with line numbers. Handle FileNotFoundException.
+Create a program that accepts user input (name, age, city) and writes it to a text file in a structured format.

@@ -1,0 +1,16 @@
+﻿Name: Prasad
+Age: 41
+City: Colombo
+--------------------
+Name: Karthik
+Age: 32
+City: Chennai
+--------------------
+Name: Ann
+Age: 22
+City: New York
+--------------------
+Name: Clark
+Age: 45
+City: California
+--------------------

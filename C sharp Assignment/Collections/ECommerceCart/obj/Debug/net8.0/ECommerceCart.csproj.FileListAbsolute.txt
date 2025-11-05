@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\bin\Debug\net8.0\ECommerceCart.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\bin\Debug\net8.0\ECommerceCart.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\bin\Debug\net8.0\ECommerceCart.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\bin\Debug\net8.0\ECommerceCart.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\bin\Debug\net8.0\ECommerceCart.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\refint\ECommerceCart.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ECommerceCart.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\ECommerceCart\obj\Debug\net8.0\ref\ECommerceCart.dll

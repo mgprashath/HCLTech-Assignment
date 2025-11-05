@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\bin\Debug\net8.0\FileCompressionSimulation.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\bin\Debug\net8.0\FileCompressionSimulation.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\bin\Debug\net8.0\FileCompressionSimulation.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\bin\Debug\net8.0\FileCompressionSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\bin\Debug\net8.0\FileCompressionSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\refint\FileCompressionSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\FileCompressionSimulation.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\FileCompressionSimulation\obj\Debug\net8.0\ref\FileCompressionSimulation.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\bin\Debug\net8.0\BankTransaction.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\bin\Debug\net8.0\BankTransaction.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\bin\Debug\net8.0\BankTransaction.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\bin\Debug\net8.0\BankTransaction.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\bin\Debug\net8.0\BankTransaction.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\refint\BankTransaction.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\BankTransaction.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\BankTransaction\obj\Debug\net8.0\ref\BankTransaction.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\bin\Debug\net8.0\ReportGenerator.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\bin\Debug\net8.0\ReportGenerator.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\bin\Debug\net8.0\ReportGenerator.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\bin\Debug\net8.0\ReportGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\bin\Debug\net8.0\ReportGenerator.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\refint\ReportGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ReportGenerator.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\ReportGenerator\obj\Debug\net8.0\ref\ReportGenerator.dll

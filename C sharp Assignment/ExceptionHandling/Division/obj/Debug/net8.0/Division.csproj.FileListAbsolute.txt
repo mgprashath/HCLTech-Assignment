@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\bin\Debug\net8.0\Division.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\bin\Debug\net8.0\Division.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\bin\Debug\net8.0\Division.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\bin\Debug\net8.0\Division.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\bin\Debug\net8.0\Division.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\refint\Division.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\Division.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\Division\obj\Debug\net8.0\ref\Division.dll

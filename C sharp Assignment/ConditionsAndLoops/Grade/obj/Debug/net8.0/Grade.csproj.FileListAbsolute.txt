@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\bin\Debug\net8.0\Grade.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\bin\Debug\net8.0\Grade.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\bin\Debug\net8.0\Grade.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\bin\Debug\net8.0\Grade.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\bin\Debug\net8.0\Grade.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\refint\Grade.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\Grade.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\Grade\obj\Debug\net8.0\ref\Grade.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\bin\Debug\net8.0\InvalidInput.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\bin\Debug\net8.0\InvalidInput.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\bin\Debug\net8.0\InvalidInput.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\bin\Debug\net8.0\InvalidInput.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\bin\Debug\net8.0\InvalidInput.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\refint\InvalidInput.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\InvalidInput.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ExceptionHandling\InvalidInput\obj\Debug\net8.0\ref\InvalidInput.dll

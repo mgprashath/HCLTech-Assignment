@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\bin\Debug\net8.0\StudentDictionary.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\bin\Debug\net8.0\StudentDictionary.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\bin\Debug\net8.0\StudentDictionary.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\bin\Debug\net8.0\StudentDictionary.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\bin\Debug\net8.0\StudentDictionary.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\refint\StudentDictionary.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\StudentDictionary.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\Collections\StudentDictionary\obj\Debug\net8.0\ref\StudentDictionary.dll

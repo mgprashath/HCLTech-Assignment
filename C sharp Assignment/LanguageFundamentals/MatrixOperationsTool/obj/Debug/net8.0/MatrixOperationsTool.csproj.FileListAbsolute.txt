@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\bin\Debug\net8.0\MatrixOperationsTool.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\bin\Debug\net8.0\MatrixOperationsTool.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\bin\Debug\net8.0\MatrixOperationsTool.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\bin\Debug\net8.0\MatrixOperationsTool.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\bin\Debug\net8.0\MatrixOperationsTool.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\refint\MatrixOperationsTool.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\MatrixOperationsTool.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\LanguageFundamentals\MatrixOperationsTool\obj\Debug\net8.0\ref\MatrixOperationsTool.dll

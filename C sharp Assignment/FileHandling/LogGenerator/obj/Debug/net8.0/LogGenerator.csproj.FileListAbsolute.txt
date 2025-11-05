@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\bin\Debug\net8.0\LogGenerator.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\bin\Debug\net8.0\LogGenerator.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\bin\Debug\net8.0\LogGenerator.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\bin\Debug\net8.0\LogGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\bin\Debug\net8.0\LogGenerator.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\refint\LogGenerator.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\LogGenerator.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\LogGenerator\obj\Debug\net8.0\ref\LogGenerator.dll

@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\bin\Debug\net8.0\ATMSimulation.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\bin\Debug\net8.0\ATMSimulation.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\bin\Debug\net8.0\ATMSimulation.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\bin\Debug\net8.0\ATMSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\bin\Debug\net8.0\ATMSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\refint\ATMSimulation.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ATMSimulation.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\ConditionsAndLoops\ATMSimulation\obj\Debug\net8.0\ref\ATMSimulation.dll

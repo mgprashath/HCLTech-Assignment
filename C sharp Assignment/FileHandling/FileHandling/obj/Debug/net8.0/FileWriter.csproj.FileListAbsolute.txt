@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\bin\Debug\net8.0\FileWriter.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\bin\Debug\net8.0\FileWriter.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\bin\Debug\net8.0\FileWriter.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\bin\Debug\net8.0\FileWriter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\bin\Debug\net8.0\FileWriter.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\refint\FileWriter.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\FileWriter.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\FileHandling\FileHandling\obj\Debug\net8.0\ref\FileWriter.dll

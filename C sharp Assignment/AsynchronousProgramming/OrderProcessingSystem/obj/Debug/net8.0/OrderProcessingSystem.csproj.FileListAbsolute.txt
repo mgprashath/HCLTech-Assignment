@@ -1,0 +1,15 @@
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.AssemblyInfoInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.AssemblyInfo.cs
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.sourcelink.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\bin\Debug\net8.0\OrderProcessingSystem.exe
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\bin\Debug\net8.0\OrderProcessingSystem.deps.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\bin\Debug\net8.0\OrderProcessingSystem.runtimeconfig.json
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\bin\Debug\net8.0\OrderProcessingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\bin\Debug\net8.0\OrderProcessingSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\refint\OrderProcessingSystem.dll
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.pdb
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\OrderProcessingSystem.genruntimeconfig.cache
+C:\Users\Prashath\OneDrive\Desktop\DotNetTraining\C sharp Assignment\AsynchronousProgramming\OrderProcessingSystem\obj\Debug\net8.0\ref\OrderProcessingSystem.dll
